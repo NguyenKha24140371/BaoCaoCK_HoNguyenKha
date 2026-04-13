@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản Phẩm - Shop Acc Where Wind Meet</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="with-fixed-nav">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <nav id="newNav" class="fixed-nav">
+        <a href="index.html" class="nav-logo">
+            <img src="images/Logo.png" alt="Shop Acc Logo" class="nav-logo-img">
+            <span class="nav-logo-text">Shop Acc</span>
+        </a>
+        <div class="nav-actions">
+            <div id="nav-user-info" class="nav-user-info">
+                <span id="nav-username" class="nav-username"></span>
+                <button id="nav-logout-btn" class="nav-logout-btn hidden">Đăng Xuất</button>
+            </div>
+            <a href="cart.html" class="nav-cart" aria-label="Giỏ Hàng">
+                🛒
+                <span class="cart-count">0</span>
+            </a>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        </div>
+    </nav>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 class="sidebar-title">Menu</h2>
+            <button class="sidebar-close-btn" id="sidebarCloseBtn">✕</button>
+        </div>
+        <ul class="sidebar-menu">
+            <li class="sidebar-menu-item"><a href="index.html" class="sidebar-menu-link"><span class="menu-icon">🏠</span><span class="menu-text">Trang Chủ</span></a></li>
+            <li class="sidebar-menu-item">
+                <button class="sidebar-menu-link" id="productsToggle">
+                    <span class="menu-icon">📦</span><span class="menu-text">Sản Phẩm</span><span class="submenu-toggle">▼</span>
+                </button>
+                <ul class="submenu" id="productsSubmenu">
+                    <li><a href="products.html" class="submenu-item">Tất cả sản phẩm</a></li>
+                    <li><a href="products.html?category=reroll" class="submenu-item">Acc Reroll</a></li>
+                    <li><a href="products.html?category=vip" class="submenu-item">Acc VIP</a></li>
+                </ul>
+            </li>
+            <li class="sidebar-menu-item"><a href="cart.html" class="sidebar-menu-link"><span class="menu-icon">🛒</span><span class="menu-text">Giỏ Hàng</span><span class="menu-badge cart-count">0</span></a></li>
+            <li class="sidebar-menu-item"><a href="login.html" class="sidebar-menu-link"><span class="menu-icon">👤</span><span class="menu-text">Đăng Nhập</span></a></li>
+            <li class="sidebar-menu-item"><a href="contact.html" class="sidebar-menu-link"><span class="menu-icon">📩</span><span class="menu-text">Liên Hệ</span></a></li>
+            <li class="sidebar-menu-item"><a href="naptien.html" class="sidebar-menu-link"><span class="menu-icon">💳</span><span class="menu-text">Nạp Tiền</span></a></li>
+        </ul>
+    </aside>
+
+    <div class="toanboweb">
+        <main class="products-page">
+            <aside class="sidebar-filter">
+                <h3>🔍 Bộ lọc</h3>
+                <div class="filter-group">
+                    <label for="category-filter">Loại tài khoản:</label>
+                    <select id="category-filter">
+                        <option value="all">Tất cả</option>
+                        <option value="reroll">Acc Reroll</option>
+                        <option value="vip">Acc VIP</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price-filter">Mức giá:</label>
+                    <select id="price-filter">
+                        <option value="all">Tất cả</option>
+                        <option value="low">Dưới 100k</option>
+                        <option value="high">Trên 100k</option>
+                    </select>
+                </div>
+            </aside>
+
+            <section class="product-content">
+                <div class="toolbar">
+                    <input type="text" id="search-input" placeholder="🔍 Tìm kiếm sản phẩm...">
+                    <div class="view-modes">
+                        <button id="btn-grid" title="Xem dạng lưới">⊞</button>
+                        <button id="btn-list" title="Xem dạng danh sách">☰</button>
+                    </div>
+                </div>
+                <div class="product-grid" id="product-list">
+                    <p style="text-align:center; color:var(--text-muted);">Đang tải sản phẩm...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-grid">
+                <div><h3>Về chúng tôi</h3><p>Uy tín - Chất lượng - Giá cả hợp lý</p></div>
+                <div><h3>Về chính sách</h3><p>Chính sách đổi trả • Bảo mật • Hoàn tiền</p></div>
+                <div><h3>Liên hệ</h3><p>Email: nguyenkhax2@gmail.com</p><p>SĐT: 0705 089 892</p></div>
+            </div>
+            <p class="copyright">&copy; Shop Acc Where Wind Meet 2026</p>
+        </footer>
+    </div>
+
+    <div class="chat-buttons">
+        <a href="https://zalo.me/0705089892" target="_blank" class="chat-btn zalo"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Icon_of_Zalo.svg" alt="Zalo"></a>
+        <a href="https://www.facebook.com/hnk.0104" target="_blank" class="chat-btn messenger"><img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Facebook_Messenger_logo_2020.svg" alt="Messenger"></a>
+        <a href="tel:0705089892" class="chat-btn phone"><img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Phone"></a>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', loadProducts);
+    </script>
+</body>
+</html>

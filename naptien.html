@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nạp Tiền - Shop Acc</title>
+    
+    <link rel="stylesheet" href="css/style.css"> 
+    
+    </head>
+<body class="with-fixed-nav">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <nav id="newNav" class="fixed-nav">
+        <a href="index.html" class="nav-logo">
+            <img src="images/Logo.png" alt="Shop Acc Logo" class="nav-logo-img">
+            <span class="nav-logo-text">Shop Acc</span>
+        </a>
+        <div class="nav-actions">
+            <div id="nav-user-info" class="nav-user-info">
+                <span id="nav-username" class="nav-username"></span>
+                <button id="nav-logout-btn" class="nav-logout-btn hidden">Đăng Xuất</button>
+            </div>
+            <a href="cart.html" class="nav-cart" aria-label="Giỏ Hàng">
+                🛒
+                <span class="cart-count">0</span>
+            </a>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        </div>
+    </nav>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 class="sidebar-title">Menu</h2>
+            <button class="sidebar-close-btn" id="sidebarCloseBtn">✕</button>
+        </div>
+        <ul class="sidebar-menu">
+            <li class="sidebar-menu-item"><a href="index.html" class="sidebar-menu-link"><span class="menu-icon">🏠</span><span class="menu-text">Trang Chủ</span></a></li>
+            <li class="sidebar-menu-item">
+                <button class="sidebar-menu-link" id="productsToggle">
+                    <span class="menu-icon">📦</span><span class="menu-text">Sản Phẩm</span><span class="submenu-toggle">▼</span>
+                </button>
+                <ul class="submenu" id="productsSubmenu">
+                    <li><a href="products.html" class="submenu-item">Tất cả sản phẩm</a></li>
+                    <li><a href="products.html?category=reroll" class="submenu-item">Acc Reroll</a></li>
+                    <li><a href="products.html?category=vip" class="submenu-item">Acc VIP</a></li>
+                </ul>
+            </li>
+            <li class="sidebar-menu-item"><a href="cart.html" class="sidebar-menu-link"><span class="menu-icon">🛒</span><span class="menu-text">Giỏ Hàng</span><span class="menu-badge cart-count">0</span></a></li>
+            <li class="sidebar-menu-item"><a href="login.html" class="sidebar-menu-link"><span class="menu-icon">👤</span><span class="menu-text">Đăng Nhập</span></a></li>
+            <li class="sidebar-menu-item"><a href="contact.html" class="sidebar-menu-link"><span class="menu-icon">📩</span><span class="menu-text">Liên Hệ</span></a></li>
+            <li class="sidebar-menu-item"><a href="naptien.html" class="sidebar-menu-link"><span class="menu-icon">💳</span><span class="menu-text">Nạp Tiền</span></a></li>
+        </ul>
+    </aside>
+
+    <div class="toanboweb">
+       <main class="naptien-page">
+    <div class="naptien-container">
+        <h2>Nạp Tiền Vào Tài Khoản</h2>
+        
+        <div class="payment-tabs">
+            <button class="tab-btn active" data-tab="tab-thecao">💳 Nạp Thẻ Cào</button>
+            <button class="tab-btn" data-tab="tab-atm">🏦 Chuyển Khoản / ATM</button>
+        </div>
+
+        <div id="tab-thecao" class="tab-content active">
+            <div class="alert-box warning">
+                <strong>Lưu ý:</strong> Chọn sai mệnh giá sẽ mất 100% giá trị thẻ. Vui lòng kiểm tra kỹ trước khi nạp!
+            </div>
+            
+            <form id="form-thecao" class="naptien-form">
+                <div class="form-group">
+                    <label>Loại thẻ</label>
+                    <select id="loaithe" required>
+                        <option value="viettel">Viettel</option>
+                        <option value="vinaphone">Vinaphone</option>
+                        <option value="mobifone">Mobifone</option>
+                        <option value="zing">Zing</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Mệnh giá</label>
+                    <select id="menhgia" required>
+                        <option value="10000">10,000 VNĐ</option>
+                        <option value="20000">20,000 VNĐ</option>
+                        <option value="50000">50,000 VNĐ</option>
+                        <option value="100000">100,000 VNĐ</option>
+                        <option value="200000">200,000 VNĐ</option>
+                        <option value="500000">500,000 VNĐ</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Mã thẻ (PIN)</label>
+                    <input type="text" id="mathe" placeholder="Nhập mã thẻ..." required>
+                </div>
+
+                <div class="form-group">
+                    <label>Số Seri</label>
+                    <input type="text" id="seri" placeholder="Nhập số seri..." required>
+                </div>
+
+                <button type="submit" class="btn-submit">Nạp Thẻ Ngay</button>
+            </form>
+        </div>
+
+        <div id="tab-atm" class="tab-content">
+            <div class="alert-box info">
+                <strong>Hướng dẫn:</strong> Chuyển khoản với nội dung bên dưới, hệ thống sẽ tự động cộng tiền trong 1-3 phút.
+            </div>
+
+            <div class="bank-info-container">
+                <div class="qr-code">
+                    <img src="images/qr.jpg" alt="Mã QR Chuyển khoản">
+                    <p></p>
+                </div>
+
+                <div class="bank-details">
+                    <div class="bank-row">
+                        <span>Ngân hàng:</span>
+                        <strong>MB Bank</strong>
+                    </div>
+                    <div class="bank-row">
+                        <span>Chủ tài khoản:</span>
+                        <strong>Ho Nguyen Kha</strong>
+                    </div>
+                    <div class="bank-row">
+                        <span>Số tài khoản:</span>
+                        <strong class="highlight">981010406</strong>
+                        <button onclick="copyText('981010406')" class="btn-copy">Copy</button>
+                    </div>
+                    <div class="bank-row">
+                        <span>Nội dung CK:</span>
+                        <strong class="highlight">NAPTIEN USER123</strong>
+                        <button onclick="copyText('NAPTIEN USER123')" class="btn-copy">Copy</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+        <footer>
+            <div class="footer-grid">
+                <div><h3>Về chúng tôi</h3><p>Uy tín - Chất lượng - Giá cả hợp lý</p></div>
+                <div><h3>Về chính sách</h3><p>Chính sách đổi trả • Bảo mật • Hoàn tiền</p></div>
+                <div><h3>Liên hệ</h3><p>Email: nguyenkhax2@gmail.com</p><p>SĐT: 0705 089 892</p></div>
+            </div>
+            <p class="copyright">&copy; Shop Acc Where Wind Meet 2026</p>
+        </footer>
+    </div>
+
+    <div class="chat-buttons">
+        <a href="https://zalo.me/0705089892" target="_blank" class="chat-btn zalo"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Icon_of_Zalo.svg" alt="Zalo"></a>
+        <a href="https://www.facebook.com/hnk.0104" target="_blank" class="chat-btn messenger"><img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Facebook_Messenger_logo_2020.svg" alt="Messenger"></a>
+        <a href="tel:0705089892" class="chat-btn phone"><img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Phone"></a>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/naptien.js"></script> 
+</body>

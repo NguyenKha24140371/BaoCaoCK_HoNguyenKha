@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Acc Reroll",
+      "price": 10000,
+      "category": "reroll",
+      "image": "images/dichvu.png",
+      "description": "Tài khoản reroll có 10 lượt. Tài khoản an toàn, uy tín, hỗ trợ đổi thông tin sau khi mua."
+    },
+    {
+      "id": 2,
+      "name": "Acc Clone 1 core",
+      "price": 100000,
+      "category": "reroll",
+      "image": "images/core.jpg",
+      "description": "Tài khoản clone có 1 core trắng thông tin lv5. Bảo hành 7 ngày, hỗ trợ 24/7."
+    },
+    {
+      "id": 3,
+      "name": "Acc Clone 2 core",
+      "price": 500000,
+      "category": "reroll",
+      "image": "images/corex2.jpg",
+      "description": "Tài khoản clone có 2 core trắng thông tin Lv5. Bảo hành 7 ngày, hỗ trợ 24/7."
+    },
+    {
+      "id": 4,
+      "name": "Acc random VIP có sẵn 1-2 skin",
+      "price": 300000,
+      "category": "vip",
+      "image": "images/boss.png",
+      "description": "Tài khoản có skin sẵn 1-2 skin vàng đã full côn trùng các map và các nhiệm vụ chính. Bảo hành 7 ngày, hỗ trợ 24/7. Hỗ trợ đổi mật khẩu, email ngay sau khi mua."
+    },
+    {
+      "id": 5,
+      "name": "Acc Random SVIP có sẵn 2-5 skin",
+      "price": 450000,
+      "category": "vip",
+      "image": "images/map.jpg",
+      "description": "Tài khoản có skin sẵn 2-5 skin vàng đã full côn trùng các map và các nhiệm vụ chính. Hỗ trợ đổi mật khẩu, email ngay sau khi mua. Hỗ trợ đổi mật khẩu, email ngay sau khi mua."
+    },
+    {
+      "id": 6,
+      "name": "Acc SSVIP có Full tâm pháp >4",
+      "price": 1000000,
+      "category": "vip",
+      "image": "images/full.jpg",
+      "description": "Tài khoản có skin sẵn 2-5 skin vàng đã full côn trùng các map và các nhiệm vụ chính. Tâm pháp >4, các kỳ thuật chính nâng cấp đầy đủ. Hỗ trợ đổi mật khẩu, email ngay sau khi mua."
+    }
+  ]
+}
